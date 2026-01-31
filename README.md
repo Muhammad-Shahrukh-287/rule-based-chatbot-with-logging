@@ -26,4 +26,10 @@ The chatbot also maintains conversation logs using file handling for future anal
 
 ---
 
+---
+
+## 🚀 Author
+Muhammad Shahrukh
+
+
 ## 📂 Project Structure
