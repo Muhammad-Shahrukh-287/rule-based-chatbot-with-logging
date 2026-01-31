@@ -1,0 +1,4 @@
+Operational error occurs interally at 7
+can only concatenate str (not "int") to str
+Operational error occurs interally at 7
+can only concatenate str (not "int") to str

@@ -1,0 +1,152 @@
+{
+    "1": {
+        "Chat no": 1,
+        "user": "hi",
+        "Bot": "Hello! How are you?"
+    },
+    "2": {
+        "Chat no": 2,
+        "user": "i am fine",
+        "Bot": "Glad to know that! What can I do for you?"
+    },
+    "3": {
+        "Chat no": 3,
+        "user": "find square of 2",
+        "Bot": "Square of 2 is 4 ."
+    },
+    "4": {
+        "Chat no": 4,
+        "user": "find cube root of 8",
+        "Bot": "Cube root of 8 is 2.0 ."
+    },
+    "5": {
+        "Chat no": 5,
+        "user": "print multiplication table of 7",
+        "Bot": "Table of 7 is printed"
+    },
+    "6": {
+        "Chat no": 6,
+        "user": "nice",
+        "Bot": "Thank you very much. I am so glad to know that. If I could assist you more? "
+    },
+    "7": {
+        "Chat no": 7,
+        "user": "bye",
+        "Bot": "Goodbye! It was a pleasure assisting you with your logic today. Have a great day!"
+    },
+    "8": {
+        "Chat no": 8,
+        "user": "hi",
+        "Bot": "Hello! How are you?"
+    },
+    "9": {
+        "Chat no": 9,
+        "user": "i am fine",
+        "Bot": "Glad to know that! What can I do for you?"
+    },
+    "10": {
+        "Chat no": 10,
+        "user": "what is your name?",
+        "Bot": "Hello! I am your Logic Bot. I can solve math problems, check pass/fail grades, and generate multiplication tables. What can I do for you?"
+    },
+    "11": {
+        "Chat no": 11,
+        "user": "who created you",
+        "Bot": "I'm sorry, I might have misunderstood. Please rephrase your request."
+    },
+    "12": {
+        "Chat no": 12,
+        "user": "okay, what math operation you can perform?",
+        "Bot": "I can perform basic operations like addition, subtraction, multiplication, and division. I can also help with logic tasks like grading."
+    },
+    "13": {
+        "Chat no": 13,
+        "user": "nice",
+        "Bot": "Thank you very much. I am so glad to know that. If I could assist you more? "
+    },
+    "14": {
+        "Chat no": 14,
+        "user": "bye",
+        "Bot": "Goodbye! It was a pleasure assisting you with your logic today. Have a great day!"
+    },
+    "15": {
+        "Chat no": 15,
+        "user": "my name is ali",
+        "Bot": "You have a nice name!"
+    },
+    "16": {
+        "Chat no": 16,
+        "user": "thanks",
+        "Bot": "I'm sorry, I might have misunderstood. Please rephrase your request."
+    },
+    "17": {
+        "Chat no": 17,
+        "user": "okay. goodjob",
+        "Bot": "Thank you very much. I am so glad to know that. If I could assist you more? "
+    },
+    "18": {
+        "Chat no": 18,
+        "user": "bye",
+        "Bot": "Goodbye! It was a pleasure assisting you with your logic today. Have a great day!"
+    },
+    "19": {
+        "Chat no": 19,
+        "user": "hello",
+        "Bot": "Hi! How are you?"
+    },
+    "20": {
+        "Chat no": 20,
+        "user": "bye",
+        "Bot": "Goodbye! It was a pleasure assisting you with your logic today. Have a great day!"
+    },
+    "21": {
+        "Chat no": 21,
+        "user": "hi",
+        "Bot": "Hello! How are you?"
+    },
+    "22": {
+        "Chat no": 22,
+        "user": "bye",
+        "Bot": "Goodbye! It was a pleasure assisting you with your logic today. Have a great day!"
+    },
+    "23": {
+        "Chat no": 23,
+        "user": "hello",
+        "Bot": "Hi! How are you?"
+    },
+    "24": {
+        "Chat no": 24,
+        "user": "bye",
+        "Bot": "Goodbye! It was a pleasure assisting you with your logic today. Have a great day!"
+    },
+    "25": {
+        "Chat no": 25,
+        "user": "hi",
+        "Bot": "Hello! How are you?"
+    },
+    "26": {
+        "Chat no": 26,
+        "user": "i am fine.",
+        "Bot": "Glad to know that! What can I do for you?"
+    },
+    "27": {
+        "Chat no": 27,
+        "user": "add 3 + 4",
+        "Bot": "The sum of 3 and 4 is 7 . "
+    },
+    "28": {
+        "Chat no": 28,
+        "user": "subtract 7 - 4",
+        "Bot": "The difference of 7 and 4 is 3 ."
+    },
+    "29": {
+        "Chat no": 29,
+        "user": "good job",
+        "Bot": "Thank you very much. I am so glad to know that. If I could assist you more? "
+    },
+    "30": {
+        "Chat no": 30,
+        "user": "no. thank you. bye!",
+        "Bot": "Goodbye! It was a pleasure assisting you with your logic today. Have a great day!"
+    }
+}
